@@ -1,0 +1,102 @@
+body {
+  margin: 0;
+  font-family: sans-serif;
+  background: linear-gradient(135deg, #c9d6ff 0%, #e2e2e2 100%);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.container {
+  padding: 30px;
+  text-align: center;
+  width: 90%;
+  max-width: 1000px;
+}
+
+h1, h2 {
+  color: navy;
+  text-align: center;
+}
+
+table {
+  width: 80%;
+  margin: 30px auto;
+  border-collapse: collapse;
+  background-color: white;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+th, td {
+  border: 1px solid #ddd;
+  padding: 12px;
+  text-align: center;
+  color: #333;
+}
+
+th {
+  background-color: #f5f5f5;
+  font-weight: bold;
+  color: navy;
+}
+
+tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+img {
+  border-radius: 50%;
+  width: 70px;
+  height: 70px;
+  object-fit: cover;
+  margin: 5px 0;
+  border: 2px solid navy;
+}
+
+button, .add-btn {
+  background-color: navy;
+  color: white;
+  padding: 10px 18px;
+  margin: 8px;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+  transition: background 0.3s ease;
+}
+
+button:hover, .add-btn:hover {
+  background-color: darkblue;
+}
+
+.form-container {
+  width: 320px;
+  margin: 60px auto;
+  background-color: white;
+  padding: 25px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+input[type="text"], input[type="file"] {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  box-sizing: border-box;
+  border-radius: 6px;
+  border: 1px solid #aaa;
+  transition: border 0.3s ease;
+}
+
+input[type="text"]:focus, input[type="file"]:focus {
+  border-color: navy;
+  outline: none;
+}
+
+.add-btn {
+  display: inline-block;
+  margin-bottom: 20px;
+}
